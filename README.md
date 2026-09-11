@@ -1,151 +1,65 @@
 # S Dinesh Kumar - Professional Portfolio
 
-A modern, professional portfolio website built with Next.js 15, TypeScript, and Tailwind CSS, showcasing my skills, projects, and experience as a Data Analyst and UI/UX Designer.
+A modern, executive portfolio website built with Next.js 16 (App Router, Turbopack), TypeScript, and Tailwind CSS, showcasing my work as an **AI & Software Engineer** specializing in Generative AI, LLMs, Deep Learning, and Full Stack Web Development.
 
-## 🌟 Features
+## Features
 
-- **Modern Design**: Stunning glassmorphism effects, gradient colors, and smooth animations
-- **Fully Responsive**: Optimized for all devices (mobile, tablet, desktop)
-- **Dark Theme**: Professional dark mode design with vibrant accent colors
-- **Smooth Animations**: Engaging micro-interactions and scroll-based animations
-- **SEO Optimized**: Proper meta tags, semantic HTML, and accessibility features
-- **Performance Focused**: Built with Next.js for optimal performance
+- **Modern Design**: Refined glassmorphism effects, curated dark palette, and smooth micro-interactions.
+- **Classic Navigation**: Floating capsule navbar with smooth scroll spy and responsive drawer.
+- **Direct Resume Access**: Floating one-click access to `Resume-S Dinesh Kumar.pdf`.
+- **Zero-Emoji Architecture**: Handcrafted vector SVG iconography across all sections.
+- **Featured AI Systems**: Showcase of production-grade projects with preview mockups and direct GitHub repository links.
+- **Fully Responsive**: Optimized for desktop, tablet, and mobile devices.
+- **SEO Optimized**: Complete metadata, semantic HTML5 structure, and accessibility compliance.
 
-## 📋 Sections
+## Sections
 
-1. **Hero Section**: Eye-catching introduction with animated background
-2. **About**: Career objective and key strengths
-3. **Experience**: Professional work history with detailed descriptions
-4. **Projects**: Showcase of key projects with technologies used
-5. **Education**: Academic timeline with institutions and achievements
-6. **Skills**: Categorized skill sets with visual progress bars
-7. **Certifications**: Professional credentials and achievements
-8. **Contact**: Contact form and social links
+1. **Hero Section**: Executive introduction, verified credentials, and direct contact chips.
+2. **About**: Career profile, full-lifecycle software capabilities, and key metrics.
+3. **Experience**: Professional roles at Kairokume Pvt. Ltd. (AI & Software Engineer) and Srivency Technology Pvt. Ltd.
+4. **Projects**: Showcase of Resume IQ, Deepfake Detection, CyberSentinel, and Multimodal AI Assistant with direct GitHub links.
+5. **Skills**: Technical Foundations, Programming Languages & Tools, Frameworks, UI/UX Design, and Soft Skills.
+6. **Education**: B.Tech in CSE (AI) at Vemu Institute of Technology (GPA: 78%), Intermediate MPC, and SSC.
+7. **Certifications**: 9 verified credentials across AWS, Microsoft, Google, Cisco, Tata, and Infosys.
+8. **Contact**: Interactive messaging form, email, phone, location, and social links.
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
 - Node.js 18+ installed
 - npm or yarn package manager
 
-### Installation
+### Development Server
 
-1. Navigate to the project directory:
-```bash
-cd portfolio-site
-```
+Run the development server:
 
-2. Install dependencies (already done):
-```bash
-npm install
-```
-
-3. Run the development server:
 ```bash
 npm run dev
 ```
 
-4. Open [http://localhost:3000](http://localhost:3000) in your browser
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### Build for Production
+### Production Build
 
 ```bash
 npm run build
-npm start
+npm run start
 ```
 
-## 🛠️ Technologies Used
+## Technologies Used
 
-- **Framework**: Next.js 15 (App Router)
-- **Language**: TypeScript
+- **Framework**: Next.js 16 (App Router with Turbopack)
+- **Language**: TypeScript 5
 - **Styling**: Tailwind CSS
-- **Icons**: Heroicons (SVG)
-- **Fonts**: Inter (Google Fonts)
-- **Animations**: CSS Animations & Transitions
+- **Icons**: Custom Mini Vector SVGs
+- **Deployment**: Vercel Ready
 
-## 📁 Project Structure
+## Contact
 
-```
-portfolio-site/
-├── app/
-│   ├── globals.css          # Global styles and animations
-│   ├── layout.tsx            # Root layout with metadata
-│   └── page.tsx              # Main page component
-├── components/
-│   ├── Navigation.tsx        # Sticky navigation bar
-│   ├── Hero.tsx              # Hero section
-│   ├── About.tsx             # About section
-│   ├── Experience.tsx        # Experience section
-│   ├── Projects.tsx          # Projects showcase
-│   ├── Education.tsx         # Education timeline
-│   ├── Skills.tsx            # Skills with progress bars
-│   ├── Certifications.tsx    # Certifications grid
-│   └── Contact.tsx           # Contact form and info
-├── public/                   # Static assets
-├── package.json              # Dependencies
-└── tailwind.config.ts        # Tailwind configuration
-```
-
-## 🎨 Design Features
-
-### Color Scheme
-- **Primary**: Blue gradient (#4facfe to #00f2fe)
-- **Secondary**: Purple gradient (#667eea to #764ba2)
-- **Background**: Dark gradient (slate-950 to blue-950)
-- **Accent Colors**: Orange, Green gradients for variety
-
-### Key Design Elements
-- Glassmorphism cards with backdrop blur
-- Gradient text effects
-- Smooth hover animations
-- Floating background elements
-- Custom scrollbar styling
-- Progress bars with gradient fills
-
-## 📱 Responsive Design
-
-- **Mobile**: Optimized for screens 320px and up
-- **Tablet**: Enhanced layout for 768px and up
-- **Desktop**: Full-featured layout for 1024px and up
-
-## 🔧 Customization
-
-### Update Personal Information
-
-Edit the component files in the `components/` directory:
-
-- **Contact Info**: `components/Contact.tsx`
-- **Social Links**: `components/Hero.tsx` and `components/Contact.tsx`
-- **Projects**: `components/Projects.tsx`
-- **Skills**: `components/Skills.tsx`
-- **Certifications**: `components/Certifications.tsx`
-
-### Change Colors
-
-Modify the gradient classes in `app/globals.css`:
-
-```css
-.bg-gradient-blue {
-  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
-}
-```
-
-## 📄 License
-
-This project is open source and available for personal use.
-
-## 📧 Contact
-
-- **Email**: s19104027625@gmail.com
-- **LinkedIn**: [dinesh-kumar-s-b9a6a1234](https://www.linkedin.com/in/dinesh-kumar-s-b9a6a1234)
-- **GitHub**: [dineshkumar-s](https://github.com/dineshkumar-s)
-- **Location**: Chittoor, Andhra Pradesh, India
-
-## 🙏 Acknowledgments
-
-Built with modern web technologies and best practices in 2026.
-
----
-
-**Made with ❤️ by S Dinesh Kumar**
+- **Name**: S Dinesh Kumar
+- **Role**: AI & Software Engineer
+- **Email**: <dk5222618@gmail.com>
+- **Phone**: +91-9100427655
+- **GitHub**: [https://github.com/DineshKumar3146](https://github.com/DineshKumar3146)
+- **LinkedIn**: [https://www.linkedin.com/in/dinesh-kumar-1016kr](https://www.linkedin.com/in/dinesh-kumar-1016kr)
